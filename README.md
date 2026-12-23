@@ -4,8 +4,16 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Python+%2B+FastAPI+%2B+React;Agentes+de+IA+con+CrewAI;Bases+de+datos+de+grafos+con+Neo4j;Testing+certificado+ISTQB+CTFL+v4.0" alt="Python, FastAPI, React, agentes de IA, Neo4j e ISTQB" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/juan-david-suarez-morales-77994138a/)
-[![Gmail](https://img.shields.io/badge/Gmail-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juandavidsuarezmorales23@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/juan-david-suarez-morales-77994138a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=juandavidsuarezmorales23@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Escr%C3%ADbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+📧 juandavidsuarezmorales23@gmail.com · 💼 [Mi perfil de LinkedIn](https://www.linkedin.com/in/juan-david-suarez-morales-77994138a/)
 
 </div>
 
